@@ -7,7 +7,7 @@
 //     mean-reversion trading loses money on this data: every active baseline
 //     (EMA cross -74, RSI-Bollinger -14, ADX momentum -54 USDC) ends negative.
 //   - The only reliably positive shape is buying the trend and holding it:
-//     buy-and-hold makes +25.3 USDC on the dev window. So the core buys 85% of
+//     buy-and-hold makes +25.3 USDC on the dev window. So the core buys 90% of
 //     the cash on the first bar and holds it to the flatten.
 //   - The race guardrail needs at least 20 filled trades, so the core is entered
 //     in chunks (each buy is at least the $100 minimum notional; splitting an
@@ -28,7 +28,7 @@ const MAX_SLIPPAGE_BPS = 200;
 /** A buy spends at least this (the harness minimum notional, $100). */
 const MIN_NOTIONAL = 100_000_000n;
 /** The core buys this share of the cash on the first bar. */
-const CORE_NUM = 85n;
+const CORE_NUM = 90n;
 const CORE_DEN = 100n;
 /** At most this many chunks per core entry (16 is the reply cap; 10 is the
  *  $100-minimum bound on $1,000 of cash). */

@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/btc-race-4h-20261201-1000/gemarizkyu/btc-race-4h-20261201-1000-entry/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 [![reward](https://make.fun/badge/btc-race-4h-20261201-1000/gemarizkyu/btc-race-4h-20261201-1000-entry/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
-A trading bot for make.fun's BTC scalp race: it trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute Orca Whirlpool bars, starting with $1,000 of paper money. The core buys 85% of the cash on the first bar and holds it to the end of the window, because on the dev window every fast trend or mean-reversion rule lost money to fees while buy-and-hold made +$25. Small $100 dip scalps around a 5-bar EMA top the filled-trade count up to 24, so the entry clears the 20-trade guardrail. The bot is deterministic: no network, no wall clock, no randomness — the same bars always give the same orders.
+A trading bot for make.fun's BTC scalp race: it trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute Orca Whirlpool bars, starting with $1,000 of paper money. The core buys 90% of the cash on the first bar and holds it to the end of the window, because on the dev window every fast trend or mean-reversion rule lost money to fees while buy-and-hold made +$25. Small $100 dip scalps around a 5-bar EMA top the filled-trade count up to 24, so the entry clears the 20-trade guardrail. The bot is deterministic: no network, no wall clock, no randomness — the same bars always give the same orders.
 
 ## Run it
 
